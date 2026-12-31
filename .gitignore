@@ -1,0 +1,5 @@
+node_modules/
+.npm-cache/
+.sandbox*/
+*.log
+.DS_Store
