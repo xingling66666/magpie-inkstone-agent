@@ -32,11 +32,16 @@
 ## 安装
 
 ```sh
-# 方式一：直接从本地目录加载（开发时最方便）
+# 方式一：从 GitHub 安装
+magpie plugin add github:xingling66666/magpie-inkstone-agent
+
+# 方式二：直接从本地目录加载（开发时最方便）
 magpie plugin add /home/dsh/dsh-workspace/magpie-inkstone-agent
 
-# 方式二：在 magpie 界面里 Plugins → Add a plugin → 选择这个目录
+# 方式三：在 magpie 界面里 Plugins → Add a plugin → 选择这个目录
 ```
+
+仓库地址：<https://github.com/xingling66666/magpie-inkstone-agent>
 
 安装后检查：
 

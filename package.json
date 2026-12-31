@@ -31,5 +31,13 @@
     "name": "书生·端砚 Agent 通道",
     "maxConcurrency": 4,
     "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0IiBmaWxsPSJub25lIj4KICA8cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iIzBGMkE1QyIvPgogIDxwYXRoIGQ9Ik0xNCA0MmM4LTIgMTQtNyAxOC0xNSAyIDUgNSA5IDEwIDEyLTkgNS0xOSA2LTI4IDNaIiBmaWxsPSIjN0ZEN0ZGIi8+CiAgPHBhdGggZD0iTTI0IDE5YzcgMSAxMyA0IDE4IDktNiAwLTExIDEtMTYgMy0xLTQtMi04LTItMTJaIiBmaWxsPSIjRkZGRkZGIi8+CiAgPGNpcmNsZSBjeD0iNDUiIGN5PSIyMCIgcj0iNCIgZmlsbD0iI0ZGRDE2NiIvPgo8L3N2Zz4="
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xingling66666/magpie-inkstone-agent.git"
+  },
+  "homepage": "https://github.com/xingling66666/magpie-inkstone-agent#readme",
+  "bugs": {
+    "url": "https://github.com/xingling66666/magpie-inkstone-agent/issues"
   }
 }
